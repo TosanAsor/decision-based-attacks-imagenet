@@ -1,0 +1,12 @@
+torch
+torchvision
+foolbox
+datasets
+huggingface_hub
+numpy
+scipy
+pandas
+matplotlib
+pillow
+tqdm
+scikit-learn
